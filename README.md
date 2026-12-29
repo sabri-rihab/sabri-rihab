@@ -77,8 +77,10 @@ const rihab = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sabri-rihab&show_icons=true&hide_border=true&bg_color=0b1020&title_color=f5c242&icon_color=7fd4ff&text_color=e6e9f5&rank_icon=github" alt="GitHub stats">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sabri-rihab&layout=compact&hide_border=true&bg_color=0b1020&title_color=f5c242&text_color=e6e9f5&langs_count=8&hide=jupyter%20notebook,html" alt="Top languages">
+<img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" width="100%">
+
+<img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" height="170">
+<img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most committed languages" height="170">
 
 <img src="https://streak-stats.demolab.com?user=sabri-rihab&hide_border=true&background=0b1020&ring=f5c242&fire=e0679a&currStreakLabel=f5c242&sideLabels=e6e9f5&dates=8d97c7&currStreakNum=ffffff&sideNums=ffffff" alt="Streak">
 
