@@ -5,7 +5,7 @@
 <br>
 
 <a href="https://sabri-rihab.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-play%20it-f5c242?style=for-the-badge&logo=githubpages&logoColor=0b1020" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/sabri-rihab/"><img src="https://img.shields.io/badge/LinkedIn-sabri--rihab-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/rihab-sabri-497281245/"><img src="https://img.shields.io/badge/LinkedIn-Rihab%20Sabri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:rihabsabri21@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hi-e0679a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <img src="https://img.shields.io/badge/based%20in-Morocco-5bd14a?style=for-the-badge" alt="Based in Morocco">
 <img src="https://komarev.com/ghpvc/?username=sabri-rihab&label=profile%20views&color=26215c&style=for-the-badge" alt="Profile views">
@@ -98,6 +98,6 @@ const rihab = {
 ### 🤝 Let's build something
 
 Looking for an **intern or junior developer** who ships full-stack apps *and* ML models?<br>
-**[Play my portfolio](https://sabri-rihab.github.io/Portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/sabri-rihab/)** · **[rihabsabri21@gmail.com](mailto:rihabsabri21@gmail.com)**
+**[Play my portfolio](https://sabri-rihab.github.io/Portfolio/)** · **[LinkedIn](https://www.linkedin.com/in/rihab-sabri-497281245/)** · **[rihabsabri21@gmail.com](mailto:rihabsabri21@gmail.com)**
 
 </div>
